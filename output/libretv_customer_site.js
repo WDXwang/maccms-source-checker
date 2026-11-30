@@ -1,5 +1,5 @@
-// 由 maccms-source-checker 自动生成于 2026-11-29T07:51:38.108Z
-// 检测通过 35/53 个接口。仅用于个人学习研究。
+// 由 maccms-source-checker 自动生成于 2026-11-30T08:53:24.220Z
+// 检测通过 33/49 个接口。仅用于个人学习研究。
 const CUSTOMER_SITES = {
     juliang: {
         api: 'https://api.juliang.live/api/provide/vod',
@@ -97,18 +97,6 @@ const CUSTOMER_SITES = {
         api: 'https://api.ffzyapi.com/api.php/provide/vod',
         name: '非凡资源',
     },
-    ffzy: {
-        api: 'http://ffzy.tv/api.php/provide/vod',
-        name: '影视 | 非凡[直连]',
-    },
-    dyttzyapi2: {
-        api: 'http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8',
-        name: '️天堂┃采集',
-    },
-    xinlangapi2: {
-        api: 'http://api.xinlangapi.com/xinlangapi.php/provide/vod',
-        name: '新浪资源(切)',
-    },
     ffzy5: {
         api: 'http://ffzy5.tv/api.php/provide/vod',
         name: '🍀┃非凡┃资源',
@@ -140,6 +128,10 @@ const CUSTOMER_SITES = {
     zuidapi: {
         api: 'https://api.zuidapi.com/api.php/provide/vod',
         name: '🥬最大资源',
+    },
+    dyttcj: {
+        api: 'https://api.dyttcj.com/api.php/provide/vod',
+        name: '🍀┃天堂┃资源',
     }
 };
 
