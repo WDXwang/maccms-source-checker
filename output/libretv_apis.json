@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T01:22:42.606Z",
-  "count": 33,
+  "updated": "2026-12-05T08:16:17.458Z",
+  "count": 32,
   "apis": [
     {
       "name": "巨量资源",
@@ -129,10 +129,6 @@
     {
       "name": "🥬最大资源",
       "api": "https://api.zuidapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "🍀┃天堂┃资源",
-      "api": "https://api.dyttcj.com/api.php/provide/vod"
     }
   ]
 }
