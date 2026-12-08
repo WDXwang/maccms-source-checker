@@ -1,7 +1,7 @@
 {
   "name": "星辰TVBox 每日实测源（点播+直播）",
-  "notes": "检测时间 2026-12-07T08:48:38.051Z；点播 35 个实测可用接口，直播 5 个可用源。仅供学习研究，请勿商用。",
-  "updated": "2026-12-07T08:48:38.051Z",
+  "notes": "检测时间 2026-12-08T11:10:25.047Z；点播 35 个实测可用接口，直播 5 个可用源。仅供学习研究，请勿商用。",
+  "updated": "2026-12-08T11:10:25.047Z",
   "sites": [
     {
       "key": "s1",
@@ -321,19 +321,19 @@
   ],
   "lives": [
     {
-      "name": "聚合直播IPTV4（333台）",
-      "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
-    },
-    {
-      "name": "直播聚合lite（7624台）",
+      "name": "直播聚合lite（7637台）",
       "type": 0,
       "url": "https://ghfast.top/https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/bbxx365_lite.txt"
     },
     {
-      "name": "全球中文台（517台）",
+      "name": "全球中文台（519台）",
       "type": 0,
       "url": "https://ghfast.top/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u"
+    },
+    {
+      "name": "聚合直播IPTV4（323台）",
+      "type": 0,
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u"
     },
     {
       "name": "广东电信IPTV（130台）",
