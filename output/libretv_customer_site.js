@@ -1,5 +1,5 @@
-// 由 maccms-source-checker 自动生成于 2026-12-18T05:47:07.530Z
-// 检测通过 42/60 个接口。仅用于个人学习研究。
+// 由 maccms-source-checker 自动生成于 2026-12-19T05:38:07.628Z
+// 检测通过 38/54 个接口。仅用于个人学习研究。
 const CUSTOMER_SITES = {
     juliang: {
         api: 'https://api.juliang.live/api/provide/vod',
@@ -93,18 +93,6 @@ const CUSTOMER_SITES = {
         api: 'https://api.ffzyapi.com/api.php/provide/vod',
         name: '非凡资源',
     },
-    ffzy: {
-        api: 'http://ffzy.tv/api.php/provide/vod',
-        name: '影视 | 非凡[直连]',
-    },
-    dyttzyapi2: {
-        api: 'http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8',
-        name: '️天堂┃采集',
-    },
-    xinlangapi2: {
-        api: 'http://api.xinlangapi.com/xinlangapi.php/provide/vod',
-        name: '新浪资源(切)',
-    },
     ffzy5: {
         api: 'http://ffzy5.tv/api.php/provide/vod',
         name: '🍀┃非凡┃资源',
@@ -157,17 +145,13 @@ const CUSTOMER_SITES = {
         api: 'https://dd.jzcbed.xyz/api.php/provide/vod',
         name: 'DD┃资源',
     },
+    hgyx: {
+        api: 'https://hong.hgyx.vip/api.php/provide/vod',
+        name: 'HG┃资源',
+    },
     mdzyapi: {
         api: 'https://www.mdzyapi.com/api.php/provide/vod',
         name: '🥬魔都资源',
-    },
-    zuidapi: {
-        api: 'https://api.zuidapi.com/api.php/provide/vod',
-        name: '🥬最大资源',
-    },
-    dyttcj: {
-        api: 'https://api.dyttcj.com/api.php/provide/vod',
-        name: '🍀┃天堂┃资源',
     }
 };
 

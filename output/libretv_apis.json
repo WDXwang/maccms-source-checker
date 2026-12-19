@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T05:47:07.530Z",
-  "count": 42,
+  "updated": "2026-12-19T05:38:07.628Z",
+  "count": 38,
   "apis": [
     {
       "name": "巨量资源",
@@ -95,18 +95,6 @@
       "api": "https://api.ffzyapi.com/api.php/provide/vod"
     },
     {
-      "name": "影视 | 非凡[直连]",
-      "api": "http://ffzy.tv/api.php/provide/vod"
-    },
-    {
-      "name": "️天堂┃采集",
-      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8"
-    },
-    {
-      "name": "新浪资源(切)",
-      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod"
-    },
-    {
       "name": "🍀┃非凡┃资源",
       "api": "http://ffzy5.tv/api.php/provide/vod"
     },
@@ -159,16 +147,12 @@
       "api": "https://dd.jzcbed.xyz/api.php/provide/vod"
     },
     {
+      "name": "HG┃资源",
+      "api": "https://hong.hgyx.vip/api.php/provide/vod"
+    },
+    {
       "name": "🥬魔都资源",
       "api": "https://www.mdzyapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "🥬最大资源",
-      "api": "https://api.zuidapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "🍀┃天堂┃资源",
-      "api": "https://api.dyttcj.com/api.php/provide/vod"
     }
   ]
 }
