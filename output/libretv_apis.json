@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T06:05:17.639Z",
-  "count": 39,
+  "updated": "2026-12-22T06:57:25.714Z",
+  "count": 42,
   "apis": [
     {
       "name": "巨量资源",
@@ -89,6 +89,18 @@
     {
       "name": "新4K采集",
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod"
+    },
+    {
+      "name": "影视 | 非凡[直连]",
+      "api": "http://ffzy.tv/api.php/provide/vod"
+    },
+    {
+      "name": "️天堂┃采集",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8"
+    },
+    {
+      "name": "新浪资源(切)",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod"
     },
     {
       "name": "🍀┃非凡┃资源",
