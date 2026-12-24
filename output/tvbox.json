@@ -1,7 +1,7 @@
 {
   "name": "星辰TVBox 每日实测源（点播+直播）",
-  "notes": "检测时间 2026-12-23T06:26:00.197Z；点播 42 个实测可用接口，直播 1 个可用源。仅供学习研究，请勿商用。",
-  "updated": "2026-12-23T06:26:00.197Z",
+  "notes": "检测时间 2026-12-24T06:35:25.634Z；点播 41 个实测可用接口，直播 1 个可用源。仅供学习研究，请勿商用。",
+  "updated": "2026-12-24T06:35:25.634Z",
   "sites": [
     {
       "key": "s1",
@@ -347,15 +347,6 @@
     },
     {
       "key": "s39",
-      "name": "HG┃资源",
-      "type": 1,
-      "api": "https://hong.hgyx.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s40",
       "name": "🥬魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -364,7 +355,7 @@
       "filterable": 1
     },
     {
-      "key": "s41",
+      "key": "s40",
       "name": "🥬最大资源",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -373,7 +364,7 @@
       "filterable": 1
     },
     {
-      "key": "s42",
+      "key": "s41",
       "name": "🍀┃天堂┃资源",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod",

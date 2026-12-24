@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T06:26:00.197Z",
-  "count": 42,
+  "updated": "2026-12-24T06:35:25.634Z",
+  "count": 41,
   "apis": [
     {
       "name": "巨量资源",
@@ -153,10 +153,6 @@
     {
       "name": "DD┃资源",
       "api": "https://dd.jzcbed.xyz/api.php/provide/vod"
-    },
-    {
-      "name": "HG┃资源",
-      "api": "https://hong.hgyx.vip/api.php/provide/vod"
     },
     {
       "name": "🥬魔都资源",
