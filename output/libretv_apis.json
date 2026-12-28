@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T06:20:09.475Z",
-  "count": 41,
+  "updated": "2026-12-28T07:15:13.796Z",
+  "count": 40,
   "apis": [
     {
       "name": "巨量资源",
@@ -15,12 +15,12 @@
       "api": "https://cj.lziapi.com/api.php/provide/vod"
     },
     {
-      "name": "光速资源",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod"
-    },
-    {
       "name": "金鹰资源",
       "api": "http://jyzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "光速资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod"
     },
     {
       "name": "素博资源",
@@ -149,10 +149,6 @@
     {
       "name": "天堂┃弹幕",
       "api": "http://dyttzy5.tv/api.php/provide/vod"
-    },
-    {
-      "name": "DD┃资源",
-      "api": "https://dd.jzcbed.xyz/api.php/provide/vod"
     },
     {
       "name": "🥬魔都资源",
