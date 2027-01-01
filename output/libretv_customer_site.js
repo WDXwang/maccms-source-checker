@@ -1,5 +1,5 @@
-// 由 maccms-source-checker 自动生成于 2026-12-31T07:06:35.767Z
-// 检测通过 28/41 个接口。仅用于个人学习研究。
+// 由 maccms-source-checker 自动生成于 2027-01-01T07:29:02.165Z
+// 检测通过 40/57 个接口。仅用于个人学习研究。
 const CUSTOMER_SITES = {
     juliang: {
         api: 'https://api.juliang.live/api/provide/vod',
@@ -89,6 +89,10 @@ const CUSTOMER_SITES = {
         api: 'http://cmsyun2.qijiyun.vip/api.php/provide/vod',
         name: '新4K采集',
     },
+    ffzy: {
+        api: 'http://ffzy.tv/api.php/provide/vod',
+        name: '影视 | 非凡[直连]',
+    },
     dyttzyapi2: {
         api: 'http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8',
         name: '️天堂┃采集',
@@ -100,6 +104,50 @@ const CUSTOMER_SITES = {
     ffzy5: {
         api: 'http://ffzy5.tv/api.php/provide/vod',
         name: '🍀┃非凡┃资源',
+    },
+    jyzyapi2: {
+        api: 'https://jyzyapi.com/provide/vod',
+        name: '金鹰┃资源',
+    },
+    subocj: {
+        api: 'https://subocj.com/api.php/provide/vod',
+        name: '速播┃资源',
+    },
+    bfzy2: {
+        api: 'https://bfzy2.tv/api.php/provide/vod',
+        name: '暴风┃镜像',
+    },
+    yyzytv: {
+        api: 'https://api.yyzy-tv.vip/inc/apijson.php',
+        name: '优质┃采集',
+    },
+    huyazy: {
+        api: 'https://huyazy.net/api.php/provide/vod',
+        name: '虎牙┃资源',
+    },
+    ukuapi88: {
+        api: 'https://api.ukuapi88.com/api.php/provide/vod',
+        name: 'U酷┃资源',
+    },
+    lzizy8: {
+        api: 'https://lzizy8.com/api.php/provide/vod',
+        name: '量子┃二号',
+    },
+    jjzyapi: {
+        api: 'http://caiji.jjzyapi.com/api.php/provide/vod',
+        name: '巨量┃资源',
+    },
+    jisuziyuan: {
+        api: 'http://www.jisuziyuan.com/api.php/provide/vod',
+        name: '极速┃二号',
+    },
+    changzhang: {
+        api: 'https://api.changzhang.tv/api.php/provide/vod',
+        name: '厂长┃二号',
+    },
+    dyttzy5: {
+        api: 'http://dyttzy5.tv/api.php/provide/vod',
+        name: '天堂┃弹幕',
     },
     mdzyapi: {
         api: 'https://www.mdzyapi.com/api.php/provide/vod',
