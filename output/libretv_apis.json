@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T07:29:02.165Z",
-  "count": 40,
+  "updated": "2027-01-02T06:57:32.133Z",
+  "count": 39,
   "apis": [
     {
       "name": "巨量资源",
@@ -89,10 +89,6 @@
     {
       "name": "新4K采集",
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod"
-    },
-    {
-      "name": "影视 | 非凡[直连]",
-      "api": "http://ffzy.tv/api.php/provide/vod"
     },
     {
       "name": "️天堂┃采集",
